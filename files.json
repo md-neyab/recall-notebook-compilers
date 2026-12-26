@@ -1,0 +1,151 @@
+{
+ "version": "594404a287ec",
+ "sets": {
+  "c": {
+   "languages": [
+    "c",
+    "cpp"
+   ],
+   "download": 22305984,
+   "disk": 84507006,
+   "files": [
+    {
+     "path": "c/llvm.wasm",
+     "size": 51633388,
+     "sha256": "0dec570d176069e23db7e388d25f9fd908504c234ce4b21dc7dc38a983cbdfba",
+     "parts": [
+      {
+       "url": "parts/efa3e0ef40fbbd12420c1356.bin",
+       "size": 8388608,
+       "sha256": "efa3e0ef40fbbd12420c1356a582a05ad1087a8d9cc054be5a13ce0cbe3b4296"
+      },
+      {
+       "url": "parts/bae49cb221271d6e6d9b1109.bin",
+       "size": 2807470,
+       "sha256": "bae49cb221271d6e6d9b1109b7da0e511656b2cb2fd2f96ae6dd53e9b7d6dcc2"
+      }
+     ]
+    },
+    {
+     "path": "c/system.box",
+     "size": 2050921,
+     "sha256": "bb6a53f596e412213e332d06335f83ea5a10429618f446412388a6fea08df1b6",
+     "parts": [
+      {
+       "url": "parts/2fe921ea99a5d8aaa7f4fe14.bin",
+       "size": 431252,
+       "sha256": "2fe921ea99a5d8aaa7f4fe14a9f619b15ddb9e5f3e429b4ebb0846b1e43710e1"
+      }
+     ]
+    },
+    {
+     "path": "c/cpp.box",
+     "size": 30822697,
+     "sha256": "5b6e3362b9b02c773246e3f3559178991f82207bcddbd75d649c0c9c3df146b3",
+     "parts": [
+      {
+       "url": "parts/32d6c9743599307809026101.bin",
+       "size": 8388608,
+       "sha256": "32d6c97435993078090261016ff682936cb275d5bc4c1beb2409f657f853fa5a"
+      },
+      {
+       "url": "parts/fb483b5959a26e4f0081535c.bin",
+       "size": 2290046,
+       "sha256": "fb483b5959a26e4f0081535c062bfd548bec1268d48e25005662e71c690e8eb9"
+      }
+     ]
+    }
+   ]
+  },
+  "go": {
+   "languages": [
+    "go"
+   ],
+   "download": 11905648,
+   "disk": 77773608,
+   "files": [
+    {
+     "path": "go/compile.wasm",
+     "size": 38373571,
+     "sha256": "245205beff361e1e37a2484c65a18886b4cd7e9a27034bbe4182079400ab66d4",
+     "parts": [
+      {
+       "url": "parts/0ad78a97d35d26ee1971b076.bin",
+       "size": 5626820,
+       "sha256": "0ad78a97d35d26ee1971b076e67921bf4afd710022c0b9b18504c24db05347ff"
+      }
+     ]
+    },
+    {
+     "path": "go/link.wasm",
+     "size": 10931727,
+     "sha256": "0121cdcdbb3d757672d1a3c083afd5a1429782250c94b6fc068af4854eda1487",
+     "parts": [
+      {
+       "url": "parts/85c93def424f4491dea6ab71.bin",
+       "size": 2082628,
+       "sha256": "85c93def424f4491dea6ab71a89ca1f1bef5e0eb70e9a61db0c687661041f68f"
+      }
+     ]
+    },
+    {
+     "path": "go/std.box",
+     "size": 28468310,
+     "sha256": "add6e3134a42733e9942a3e32a78b9dcb3976931f126b10eb24b5a54c275e131",
+     "parts": [
+      {
+       "url": "parts/70b7991e913342cd189ee569.bin",
+       "size": 4196200,
+       "sha256": "70b7991e913342cd189ee569eb983d083d23d1669fe1b147e5c12d7b2891b3d3"
+      }
+     ]
+    }
+   ]
+  },
+  "java": {
+   "languages": [
+    "java"
+   ],
+   "download": 3612123,
+   "disk": 7187379,
+   "files": [
+    {
+     "path": "java/compiler.wasm",
+     "size": 4843614,
+     "sha256": "f76d9063301337db403e5460259d1f748211c0c16822be02229dbabdc9451360",
+     "parts": [
+      {
+       "url": "parts/e2c5e6a872833582572ae2be.bin",
+       "size": 1312634,
+       "sha256": "e2c5e6a872833582572ae2be5328635242279fe4d63a0d0d33d8f281ef49bad5"
+      }
+     ]
+    },
+    {
+     "path": "java/sdk.bin",
+     "size": 211502,
+     "sha256": "9d15247024df155182da49bfb9eb2a34f21b8a43ad6145e317dcbf6245e4ce7e",
+     "parts": [
+      {
+       "url": "parts/3d60e3cd6880afef2ec27332.bin",
+       "size": 209745,
+       "sha256": "3d60e3cd6880afef2ec27332f34ea9bf383a98efd7969ddbe1763f269d1452ee"
+      }
+     ]
+    },
+    {
+     "path": "java/runtime.bin",
+     "size": 2132263,
+     "sha256": "7a9e0a1efaa6acc9e4bd667014d7d00a727aaab1cbee659e9c8f080f02f43728",
+     "parts": [
+      {
+       "url": "parts/5cd0a161953da9ed59b9744e.bin",
+       "size": 2089744,
+       "sha256": "5cd0a161953da9ed59b9744e47cc6d24b4ebda682b8b02d189fbc88bc0994146"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

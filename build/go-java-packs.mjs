@@ -1,0 +1,10 @@
+import { readFileSync, writeFileSync, copyFileSync } from 'node:fs';
+import { gunzipSync } from 'node:zlib';
+import { box } from './box.mjs';
+const packs = new URL('../packs/', import.meta.url).pathname, [go, java] = process.argv.slice(2);
+for (const name of ['compile', 'link']) copyFileSync(`${go}/${name}.wasm`, `${packs}go/${name}.wasm`);
+const names = readFileSync(`${go}/list.txt`, 'utf8').trim().split('\n').map((line) => line.split(' ')[0]);
+writeFileSync(`${packs}go/std.box`, box(names.map((name) => [`pkg/${name}.a`, `${go}/pkg/${name}.a`])));
+copyFileSync(`${java}/compiler.wasm`, `${packs}java/compiler.wasm`);
+copyFileSync(`${java}/sdk.bin`, `${packs}java/sdk.bin`);
+copyFileSync(`${java}/runtime.bin.gz`, `${packs}java/runtime.bin`);
