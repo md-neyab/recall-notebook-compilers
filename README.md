@@ -2,7 +2,7 @@
 
 Files that a phone app downloads once, so that programs in C, C++, Go and Java can be compiled and run without internet, inside a WebView. Everything is WebAssembly or data for it. There is no native program in here.
 
-The files are in the release [parts](../../releases/tag/parts). `files.json` lists every file with its size, its parts and their SHA-256. A part is a piece (8 MB at most) of a file packed with Brotli: put the parts of a file together in their order, then unpack. The name of a part is the start of its SHA-256, so a part never changes.
+The files are in `parts/`. `files.json` lists every file with its size, its parts and their SHA-256. A part is a piece (8 MB at most) of a file packed with Brotli: put the parts of a file together in their order, then unpack. The name of a part is the start of its SHA-256, so a part never changes.
 
 | Set | Download | Unpacked |
 |---|---|---|
@@ -24,6 +24,6 @@ The files are in the release [parts](../../releases/tag/parts). `files.json` lis
 
 All licences are in `licences/`. How everything was made is in `build/`.
 
-**Source of the Java compiler:** `java-compiler-source.tar.gz` in the same release holds the complete source of javac as used here, the changed files and the scripts that build it.
+**Source of the Java compiler:** `java-compiler-source.tar.gz` in this repository holds the complete source of javac as used here, the changed files and the scripts that build it.
 
 These are not official builds of LLVM, Go, OpenJDK or TeaVM, and those projects have nothing to do with them. No warranty.
